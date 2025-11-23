@@ -1,11 +1,11 @@
 
 {
-  
   "name": "todo-react-app",
+  "homepage": "https://XhelilDev.github.io/todo-react-app",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://XhelilDev.github.io/todo-react-app",
+  
   "scripts": {
     "dev": "vite",
     "build": "vite build",
