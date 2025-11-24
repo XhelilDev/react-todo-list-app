@@ -28,6 +28,7 @@ function App() {
 
     setTodos((prev) => [...prev, newTodo]);
     setTitle("");
+  
   }
 
   function toggleCompleted(id) {
